@@ -18,8 +18,6 @@
 - **[Garda](https://garda.pablobellon.com/)**: clínica veterinaria que orienta sobre si un caso es urgente.
 - **[Rebumbio](https://rebumbio.pablobellon.com/)**: festival con dos diseños y música creada en el navegador.
 
-Cómo se hizo cada uno: [pablobellon.com/proyectos](https://pablobellon.com/proyectos)
-
 **Trabajo con** React, TypeScript, Astro, Three.js, Tailwind CSS, Sass, Node.js, Express, MySQL, Supabase, PHP, Vitest y GitHub Actions.
 
 <details>
