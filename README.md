@@ -1,8 +1,8 @@
-# Pablo Bellón Ruibal
+[![Portada de pablobellon.com: Pablo Bellón, desarrollador web en A Coruña](img/pablobellon.webp)](https://pablobellon.com)
 
 **Desarrollador web en A Coruña, Galicia.** Hago webs y aplicaciones con React, TypeScript y Astro, cuidadas en diseño, rendimiento y accesibilidad. Antes trabajé más de 15 años en la industria.
 
-[Web](https://pablobellon.com) · [LinkedIn](https://www.linkedin.com/in/pablobellonruibal/) · [contacto@pablobellon.com](mailto:contacto@pablobellon.com)
+**[Ver mi web: pablobellon.com](https://pablobellon.com)** · [LinkedIn](https://www.linkedin.com/in/pablobellonruibal/) · [contacto@pablobellon.com](mailto:contacto@pablobellon.com)
 
 ## Tres proyectos para empezar
 
