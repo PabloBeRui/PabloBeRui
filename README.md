@@ -18,7 +18,9 @@
 - **[Garda](https://garda.pablobellon.com/)**: clínica veterinaria que orienta sobre si un caso es urgente.
 - **[Rebumbio](https://rebumbio.pablobellon.com/)**: festival con dos diseños y música creada en el navegador.
 
-**Trabajo con** React, TypeScript, Astro, Three.js, Tailwind CSS, Sass, Node.js, Express, MySQL, Supabase, PHP, Vitest y GitHub Actions.
+**Trabajo a diario con agentes de IA** como Claude Code y Antigravity: planifico, dirijo y reviso lo que hacen, y sigo aprendiendo con cada proyecto.
+
+**Tecnologías:** React, TypeScript, Astro, Three.js, Tailwind CSS, Sass, Node.js, Express, MySQL, Supabase, PHP, Vitest y GitHub Actions.
 
 <details>
 <summary><strong>English</strong></summary>
@@ -35,6 +37,8 @@
 - **[Moenda](https://moenda.pablobellon.com/)**: coffee shop where you choose by flavour and grind.
 - **[Garda](https://garda.pablobellon.com/)**: veterinary clinic website that helps you tell whether a case is urgent.
 - **[Rebumbio](https://rebumbio.pablobellon.com/)**: festival website with two full designs and music generated in the browser.
+
+**I work with AI agents every day**, such as Claude Code and Antigravity: I plan, direct and review what they do, and I keep learning with every project.
 
 More at [pablobellon.com/en](https://pablobellon.com/en/)
 
